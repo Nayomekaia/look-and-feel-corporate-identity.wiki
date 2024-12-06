@@ -14,7 +14,8 @@ hieronder staan de scores van de lighthouse test op iedere pagina
 - account page [79% toegankelijk](https://ibb.co/Gd9dmt7)
 
 de 3 problemen die naar boven kwamen waren 
-Probleem met de a oftewel link in de knop
+
+### Probleem met de a oftewel link in de knop
 Het gebruik van een a binnen een knop kan verwarrend zijn voor gebruikers, vooral voor degenen die schermlezers gebruiken. Schermlezers kunnen de knop en de link als hetzelfde beschouwen, wat leidt tot verwarring over welke actie er uitgevoerd moet worden. vooral als er meerdere links gebruikt worden in de pagina daarom is een scheiding hiervan belangerijk.
 
 Wat heeft de gebruiker eraan?
